@@ -29,11 +29,11 @@ When you're happy, you hit `C-c C-c` and all the changes are committed back to t
 
 # File/buffer/window manipulation
 * `SPC <n>`
- * go to nth window
+    * go to nth window
 * `SPC u SPC <n>`
- * close nth window
+    * close nth window
 * `SPC b <n>`
- * move buffer to nth window
+    * move buffer to nth window
 * `SPC u SPC b <n>`
- * swap buffer with nth window
+    * swap buffer with nth window
 
