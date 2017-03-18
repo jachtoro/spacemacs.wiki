@@ -26,3 +26,7 @@ When you're happy, you hit `C-c C-c` and all the changes are committed back to t
 (if you don't have ag installed it may use grep/ack/pt, I'm not sure which of these have -G, I always use ag because it's fast)
 2) You can also pass the flag -C to SPC /. This will give you the lines 2 above and below your hits so you can see more of what 's going on, that you are not making mistakes
 3) You can actually do C-SPC to select a subset of the hits. If you do that, then when you hit C-c C-e only the selected hits gets pulled into the special buffer. So this lets you manually select replacements basically, project wide.
+
+# File/buffer/window manipulation
+>> SPC <n>, SPC u SPC <n>, SPC b <n>, SPC u SPC b <n>
+go to nth window, close nth window, move buffer to nth window, swap buffer with nth window
